@@ -1,0 +1,39 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.navbar {
+  background-color: #004080;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.controls {
+  margin: 20px;
+  padding: 10px;
+  background: #f0f8ff;
+  border-radius: 10px;
+}
+
+.controls label {
+  display: block;
+  margin: 10px 0;
+}
+
+.wave-canvas {
+  border: 2px solid #004080;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.content,
+.quiz {
+  margin: 20px;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
